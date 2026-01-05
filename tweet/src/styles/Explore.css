@@ -1,0 +1,42 @@
+.explore-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+}
+
+.explore-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1da1f2;
+  margin-bottom: 20px;
+}
+
+.trend-card {
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.trend-card h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.trend-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.trend-card span {
+  font-size: 13px;
+  color: #888;
+}
+
+.loading-trigger {
+  text-align: center;
+  padding: 10px;
+  color: #888;
+}

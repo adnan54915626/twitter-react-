@@ -1,0 +1,128 @@
+/* ✅ Full-Screen Background */
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(to bottom, #1da1f2, #007bff);
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+/* ✅ Make Login Card Centered */
+.auth-card {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ✅ Twitter Logo */
+.twitter-logo {
+  margin-bottom: 15px;
+  color: #1da1f2;
+}
+
+/* ✅ Login Title */
+.auth-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 20px;
+}
+
+/* ✅ Input Fields */
+.auth-input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s;
+  margin-bottom: 15px;
+}
+
+.auth-input:focus {
+  border-color: #1da1f2;
+}
+
+/* ✅ Login Button */
+.auth-btn {
+  background: #1da1f2;
+  color: white;
+  padding: 12px;
+  border-radius: 25px;
+  font-size: 16px;
+  width: 100%;
+  font-weight: bold;
+  transition: 0.3s;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.auth-btn:hover {
+  background: #0d8ae5;
+}
+
+/* ✅ Google Sign-In Button */
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: white;
+  color: black;
+  padding: 12px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.google-logo {
+  font-size: 24px;
+}
+
+/* ✅ Hover Effect */
+.google-btn:hover {
+  background: #f0f0f0;
+}
+
+/* ✅ Divider */
+.divider {
+  width: 100%;
+  border: 1px solid #ddd;
+  margin: 20px 0;
+}
+
+/* ✅ Footer Text */
+.auth-toggle {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.auth-toggle span {
+  color: #1da1f2;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.auth-toggle span:hover {
+  text-decoration: underline;
+}
+
+/* ✅ Ensure It Stretches on All Screen Sizes */
+@media (max-width: 768px) {
+  .auth-card {
+    width: 90%;
+  }
+}

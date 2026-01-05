@@ -1,0 +1,155 @@
+/* Tweet Container */
+.tweet-container {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+.tweet-container:hover {
+  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+/* Tweet Header */
+.tweet-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.tweet-user-photo {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.tweet-username {
+  font-weight: 600;
+  font-size: 15px;
+  color: #14171a;
+}
+
+/* Tweet Content */
+.tweet-text {
+  font-size: 15px;
+  color: #0f1419;
+  margin-bottom: 8px;
+}
+
+/* Tweet Image */
+.tweet-images {
+  margin-top: 8px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tweet-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 6px;
+}
+
+/* Tweet Actions */
+.tweet-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 6px;
+}
+
+.like-btn,
+.comment-btn,
+.retweet-btn,
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #0911f0;
+  transition: color 0.2s ease;
+}
+
+.like-btn:hover,
+.comment-btn:hover,
+.retweet-btn:hover,
+.delete-btn:hover {
+  color: #050505;
+}
+
+/* Comment Box */
+.comment-section {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.comment-input {
+  flex: 1;
+  padding: 6px 10px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+}
+
+.comment-btn {
+  padding: 6px 12px;
+  border: none;
+  background-color: #0b000034;
+  color: rgba(43, 14, 230, 0.958);
+  font-size: 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Comments Display */
+.comments-container {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #444;
+}
+
+.comment-text {
+  margin-bottom: 4px;
+}
+
+/* 🧾 Username and time inline */
+.tweet-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #657786;
+}
+
+/* 🧾 Name formatting */
+.tweet-username {
+  font-weight: 600;
+  color: #0f1419;
+}
+
+/* 🧾 The dot separator */
+.tweet-dot {
+  font-weight: bold;
+  font-size: 18px;
+  margin: 0 2px;
+  line-height: 0;
+}
+
+/* 🧾 Time formatting */
+.tweet-time {
+  font-size: 13px;
+  color: #657786;
+}
+@media (min-width: 1600px) {
+  .feed-wrapper {
+    max-width: 960px;
+  }
+}

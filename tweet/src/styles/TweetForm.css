@@ -1,0 +1,104 @@
+/* === Entire Tweet Form === */
+.tweet-form {
+  width: 100%;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid #e6ecf0;
+  margin-bottom: 16px;
+  box-shadow: none;
+  transition: box-shadow 0.2s ease-in-out;
+  position: relative;
+}
+
+.tweet-form:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* === Input === */
+.tweet-input {
+  width: 100%;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+/* === Upload & Tweet Button in same row === */
+.tweet-image {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+  gap: 12px;
+}
+
+/* === Upload Button === */
+.upload-label {
+  padding: 6px 12px;
+  font-size: 14px;
+  color: #1da1f2;
+  border: 1px solid #1da1f2;
+  background-color: #e8f5fd;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.upload-label:hover {
+  background-color: #d2eafc;
+}
+
+.tweet-image input[type="file"] {
+  display: none;
+}
+
+/* === Tweet Button next to upload === */
+.tweet-btn {
+  background-color: #1da1f2;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 9999px;
+  font-weight: bold;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  height: 38px;
+  text-transform: capitalize;
+}
+
+.tweet-btn:hover {
+  background-color: #0d8ae5;
+}
+
+/* === Preview images === */
+.preview-image {
+  width: 100%;
+  max-width: 300px;
+  max-height: 200px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+.image-preview-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* === Error + Progress === */
+.upload-progress {
+  font-size: 14px;
+  color: gray;
+  margin-top: 6px;
+}
+
+.error-message {
+  font-size: 14px;
+  color: red;
+  margin-top: 6px;
+}
+@media (min-width: 1600px) {
+  .feed-wrapper {
+    max-width: 960px;
+  }
+}

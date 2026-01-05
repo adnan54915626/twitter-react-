@@ -1,0 +1,74 @@
+/* App Layout Container */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5f8fa;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background-color: white;
+  padding: 20px;
+  border-right: 1px solid #e6ecf0;
+  flex-shrink: 0;
+}
+
+/* Main Content Layout */
+.main-content {
+  flex-grow: 1;
+  width: 100%;
+  padding: 0;                 /* ✅ Removed default padding */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Feed Container (inside main-content) */
+.feed-wrapper {
+  max-width: 820px;           /* ✅ Adjust width */
+  margin: 0 auto;             /* ✅ Center it */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Right Panel (optional) */
+.right-panel {
+  width: 300px;
+  background-color: #f7f9f9;
+  padding: 20px;
+  border-left: 1px solid #e6ecf0;
+  flex-shrink: 0;
+}
+
+/* Responsive Layout for Tablets */
+@media (max-width: 1024px) {
+  .right-panel {
+    display: none;
+  }
+}
+
+/* Responsive Layout for Mobile */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    width: 100%;
+  }
+
+  .feed-wrapper {
+    max-width: 100%;
+    padding: 10px;
+  }
+}
+
+/* Global Body Fix */
+body {
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+}

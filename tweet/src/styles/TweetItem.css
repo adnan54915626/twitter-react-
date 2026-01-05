@@ -1,0 +1,105 @@
+/* TweetItem.css */
+
+.tweet-item {
+  background: #ffffff;
+  padding: 16px;
+  border-bottom: 1px solid #e6ecf0;
+  border-radius: 0px;
+  margin-bottom: 0px;
+  transition: background 0.2s ease;
+}
+
+.tweet-item:hover {
+  background: #f7f9f9;
+}
+
+.tweet-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tweet-user-photo {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.tweet-username {
+  font-weight: bold;
+  color: #0f1419;
+  font-size: 15px;
+}
+
+.tweet-text {
+  margin-top: 8px;
+  font-size: 15px;
+  color: #0f1419;
+}
+
+.tweet-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+  object-fit: contain;
+  max-height: 400px;
+}
+
+.tweet-actions {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 10px;
+  color: #536471;
+}
+
+.tweet-actions button {
+  background: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s ease;
+}
+
+.tweet-actions button:hover {
+  color: #1da1f2;
+}
+
+.comment-section {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.comment-section input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 9999px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.comment-submit-btn {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  background-color: #1da1f2;
+  color: white;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.comment-submit-btn:hover {
+  background-color: #0d8ae5;
+}
+
+.tweet-comment {
+  font-size: 14px;
+  margin-top: 6px;
+  color: #444;
+}
